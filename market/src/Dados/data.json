@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "desc": "Don Quixote Plushie",
+        "imagem": "../../public/don.jpg",
+        "preco": 69.90
+    },
+    {
+        "id": 2,
+        "desc": "Sinclair Plushie",
+        "imagem": "../../public/sinclair.jpg",
+        "preco": 99.90
+    },
+    {
+        "id": 3,
+        "desc": "Yi Sang Plushie",
+        "imagem": "../../public/yi sang.jpg",
+        "preco": 129.90
+    },
+    {
+        "id": 4,
+        "desc": "Don Kixote Plushie",
+        "imagem": "../../public/donkigood.webp",
+        "preco": 89.90
+    },
+    {
+        "id": 5,
+        "desc": "Faust Plushie",
+        "imagem": "../../public/faust.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 6,
+        "desc": "Paus Plushie",
+        "imagem": "../../public/faustgood.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 7,
+        "desc": "Gregor Plushie",
+        "imagem": "../../public/gregor.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 8,
+        "desc": "Roachman Plushie",
+        "imagem": "../../public/gregorgood.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 9,
+        "desc": "Heathcliff Plushie",
+        "imagem": "../../public/heathcliff.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 10,
+        "desc": "Hong Lu Plushie",
+        "imagem": "../../public/hong lu.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 11,
+        "desc": "Jia Bayou Plushie",
+        "imagem": "../../public/hongsmile.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 12,
+        "desc": "Ishmael Plushie",
+        "imagem": "../../public/ishmael.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 13,
+        "desc": "Pequod Kid Plushie",
+        "imagem": "../../public/ishmaelgood.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 14,
+        "desc": "Meursault Plushie",
+        "imagem": "../../public/meursault.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 15,
+        "desc": "Outis Plushie",
+        "imagem": "../../public/outis.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 16,
+        "desc": "Rodion Plushie",
+        "imagem": "../../public/rodion.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 17,
+        "desc": "Ryoshu Plushie",
+        "imagem": "../../public/ryoshu.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 18,
+        "desc": "Yoshihide Plushie",
+        "imagem": "../../public/ryoshugood.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 19,
+        "desc": "Ideal Plushie",
+        "imagem": "../../public/yisanggood.webp",
+        "preco": 89.90
+    },
+    {
+        "id": 20,
+        "desc": "Effloresced E.G.O: Spicebush Yi Sang",
+        "imagem": "../../public/yibaek.webp",
+        "preco": 79.90
+    },
+        {
+        "id": 21,
+        "desc": "Edgar Family Chief Butler Ryoshu",
+        "imagem": "../../public/maidoshu.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 22,
+        "desc": "The One Who Shall Grip Sinclair",
+        "imagem": "../../public/gripclair.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 23,
+        "desc": "Qing Assoc. East Section 3 Don Quixote",
+        "imagem": "../../public/qincxote.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 24,
+        "desc": "Lobotomy E.G.O:Sunshower Heathcliff",
+        "imagem": "../../public/sunshower.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 25,
+        "desc": "Firefist Office Survivor Gregor",
+        "imagem": "../../public/firefistgreg.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 26,
+        "desc": "Heishou Pack - Mao Branch Adept Faust",
+        "imagem": "../../public/maust.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 27,
+        "desc": "Charon",
+        "imagem": "../../public/charon.webp",
+        "preco": 79.90
+    },
+    {
+        "id": 28,
+        "desc": "Vergilius",
+        "imagem": "../../public/verg.webp",
+        "preco": 79.90
+    }
+]
